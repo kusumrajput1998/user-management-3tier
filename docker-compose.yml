@@ -19,3 +19,12 @@ services:
       - "5000:5000"
     depends_on:
       - mysql
+
+  frontend:
+    build: ./frontend
+    container_name: frontend-app
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
