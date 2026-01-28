@@ -10,8 +10,13 @@ def get_users():
     cursor.execute("SELECT * FROM users")
     users = cursor.fetchall()
     conn.close()
-    return jsonify(users)
+
+    return jsonify({
+        "version": "v2",
+        "users": users
+    })
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
 

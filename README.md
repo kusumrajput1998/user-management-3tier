@@ -1,9 +1,27 @@
-# User Management 3-Tier Application
+# 3-Tier DevOps Project – Jenkins & Kubernetes
 
-This is a simple 3-tier application:
-- Frontend: HTML + JavaScript
-- Backend: Flask REST API
-- Database: MySQL
+This project demonstrates an end-to-end DevOps workflow using Docker, Jenkins, and Kubernetes.
 
-This project is intended to be used by DevOps engineers for deployment,
-containerization, and CI/CD practice.
+## Architecture
+- Frontend: Nginx
+- Backend: Flask
+- Database: MySQL (PVC)
+- CI/CD: Jenkins + GitHub Webhook
+- Orchestration: Kubernetes (Minikube)
+
+## Features
+- CI/CD pipeline using Jenkins
+- Kubernetes deployments with rolling updates
+- Self-healing and zero-downtime deployments
+- Persistent storage using PVC
+- Nginx reverse proxy for frontend-backend communication
+
+## How to Run
+1. Clone the repository
+2. Deploy using Kubernetes manifests
+3. Access frontend via NodePort / Minikube service
+
+## Learning Outcomes
+- Hands-on Kubernetes deployments
+- CI/CD automation
+- Real-world debugging of services, storage, and configs
