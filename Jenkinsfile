@@ -13,7 +13,7 @@ pipeline {
         stage('Deploy to App EC2') {
             steps {
                 sh '''
-                ssh ec2-user@3.237.204.164 "
+                ssh ec2-user@44.211.230.194 "
                   cd ~/devops/user-management-3tier &&
                   git pull &&
                   docker-compose down &&
